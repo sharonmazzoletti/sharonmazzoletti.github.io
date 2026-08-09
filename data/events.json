@@ -1,24 +1,6 @@
 {
   "events": [
     {
-      "id": "liminal-space-2026",
-      "title": "Liminal Space",
-      "dates": [
-        {
-          "date": "Sa, 29.08.26, 19:00",
-          "location": "Krienser Industrie Konzerte, Werkstrasse 1, 6010 Kriens"
-        }
-      ],
-      "description": "<p>Nach der erfolgreichen Erstaufführung des Programms nehme ich \"liminal space\" noch einmal auf:</p><p><br></p><p>Wie ein Möbelstück soll Musik sein, findet Erik Satie: den Raum verschönern, ohne ihn gänzlich einzunehmen.</p><p>In diesem Geist lade ich zu einem Konzert, bei dem die Gäste sich im Raum hinsetzen oder bewegen können, wie sie das wollen, Cocktails schlürfen und Snacks essen, während ich den Raum möbliere.</p><p>Mit Werken von Erik Satie, Marie Awadis, Nadia Boulanger und Philip Glass.</p><p>Tickets zu 50 | 30 CHF inkl. Finger Food und Getränke</p><p>Reservieren unter:</p>",
-      "imageUrl": "images/events/liminal-space-2026.webp",
-      "imageAlt": "Liminal Space Konzertflyer",
-      "button": {
-        "text": "Anmelden",
-        "href": "mailto:info@kikonzerte.ch?subject=Anmeldung%20KiK%2029.08.26%2C%2019%3A00",
-        "newTab": false
-      }
-    },
-    {
       "id": "herbstkonzerte-2026",
       "title": "Herbstkonzerte 2026",
       "dates": [
@@ -49,6 +31,10 @@
       "title": "Femme • tastique",
       "dates": [
         {
+          "date": "Sa, 03.04.27, 15:00",
+          "location": "Haus der Musik, Rapperswil SG"
+        },
+        {
           "date": "So, 29.08.27, 17:00",
           "location": "Kirche Kleinhöchstetten"
         }
@@ -59,6 +45,28 @@
       "button": {
         "text": "Anmelden",
         "href": "mailto:trionoteanote@gmail.com?subject=Anmeldung%20Femme%20tastique",
+        "newTab": false
+      }
+    },
+    {
+      "id": "konzert-1786274507662",
+      "title": "Neujahrskonzerte",
+      "dates": [
+        {
+          "date": "Fr, 31.12.27, 19:00",
+          "location": "Kirche Wynau"
+        },
+        {
+          "date": "So, 16.01.28, 17:00",
+          "location": "Chalet Elim, Beinwil am See"
+        }
+      ],
+      "description": "Zum Jahreswechsel lädt das Trio Note à Note zu einer besonderen musikalischen Entdeckungsreise. Das Festtagsprogramm spannt einen Bogen vom grossen Trio für zwei Flöten und Klavier von Friedrich Kuhlau über den venezianischen Barock bis hin zu Arrangements von bekannten Orchesterwerken und einem krönenden Bravourstück zum Abschluss. Dabei verflicht das Trio geschickt gewichtige Melodien mit schillernden Klängen&nbsp; und fängt so die mal melancholische, mal lebhafte Stimmung des Winters ein.<br><br><p></p>",
+      "imageUrl": "images/events/konzert-1786274507662.webp",
+      "imageAlt": "",
+      "button": {
+        "text": "Anmelden",
+        "href": "mailto:trionoteanote@gmail.com",
         "newTab": false
       }
     }
