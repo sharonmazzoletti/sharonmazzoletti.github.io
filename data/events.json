@@ -15,14 +15,18 @@
         {
           "date": "Sa, 14.11.26, 19:30",
           "location": "Chalet Elim, Beinwil am See"
+        },
+        {
+          "date": "So, 15.11.26, 11:00",
+          "location": "Musiksaal Tellenmatt, Stans"
         }
       ],
       "description": "<p>Das Herbstprogramm des Trio Note à Note \"Waldspaziergang\" spannt einen Bogen vom italienischen Barock bis zu den schillernden Klängen des 20. Jahrhunderts. Eingerahmt von zwei Monumentalwerken der Flötenliteratur – dem Trio op. 119 von Friedrich Kuhlau und der Valse di Bravura op. 33 von Franz Doppler – führt das Programm gleich einem Spaziergang durch die Epochen. Neben einem Divertimento der barocken Komponistin Anna Bon di Venezia erklingt Vogelgesang in Beethovens \"Adagio für die Flötenuhr\", eine Sternenserenade der Romantikerin Cécile Chaminade und die namensgebenden \"Klänge des Waldes\" der erst letztes Jahr verstorbenen Sofia Gubaidulina.</p><p>Eintritt frei – Kollekte</p>",
       "imageUrl": "images/events/herbstkonzerte-2026.webp",
-      "imageAlt": "Herbstkonzerte 2026",
+      "imageAlt": "Waldspaziergang 2026",
       "button": {
         "text": "Anmelden",
-        "href": "mailto:trionoteanote@gmail.com?subject=Anmeldung%20Herbstkonzerte%202026",
+        "href": "mailto:trionoteanote@gmail.com?subject=Anmeldung%20Waldspaziergang%202026",
         "newTab": false
       }
     },
@@ -39,12 +43,12 @@
           "location": "Kirche Kleinhöchstetten"
         }
       ],
-      "description": "<p>Lange Zeit war die Musikgeschichte eine Geschichte der Männer. Doch abseits der bekannten Pfade existiert ein reiches Repertoire an Kammermusik, das von Frauen geschaffen wurde – voller Innovation, emotionaler Tiefe und technischer Brillanz. Im Sommer 2027 holt das Trio Note à Note Werke aus dem 20. und 21. Jahrhundert aus der Nische auf die Bühne.</p>",
+      "description": "<p>Lange Zeit war die Musikgeschichte eine Geschichte der Männer. Doch abseits der bekannten Pfade existiert ein reiches Repertoire an Kammermusik, das von Frauen geschaffen wurde – voller Innovation, emotionaler Tiefe und technischer Brillanz. Im Sommer 2027 holt das Trio Note à Note Werke aus dem 20. und 21. Jahrhundert aus der Nische auf die Bühne. Ein Highlight des Programms ist die Uraufführung des eigens fürs Trio komponierten Werkes \"Seifeblätterli\" der Schweizer Komponistin Céline Fankhauser, ein weiteres die Aufführung der Suite von Rebecca Clarke, deren Manuskripte erst vor wenigen Jahren wiederentdeckt und verlegt wurden. Das Trio Note à Note hat das Werk für zwei Violinen und Klavier eigens für die Besetzung für zwei Flöten und Klavier arrangiert. Des weiteren erklingen Werke von Alise Rancāne, Takako Ono, Laura Pettigrew und Hedwige Chrétien.</p>",
       "imageUrl": "images/events/femme-tastique-2027.webp",
       "imageAlt": "Femme tastique 2027",
       "button": {
         "text": "Anmelden",
-        "href": "mailto:trionoteanote@gmail.com?subject=Anmeldung%20Femme%20tastique",
+        "href": "mailto:trionoteanote@gmail.com?subject=Anmeldung%20Femme%20tastique%202027",
         "newTab": false
       }
     },
