@@ -1,13 +1,61 @@
 {
   "events": [
     {
-      "id": "femme-tastique-2027",
-      "title": "Femme • tastique 2027",
+      "id": "konzert-1797950978471",
+      "title": "queerchor schweiz - To the Hands",
       "dates": [
+        {
+          "date": "Sa, 20.03.27, 19:30",
+          "location": "Kulturkirche Paulus, Basel"
+        },
+        {
+          "date": "So, 21.03.27, 18:00",
+          "location": "Fri-Son, Fribourg"
+        },
+        {
+          "date": "Sa, 03.04.27, 19:30",
+          "location": "Neubad, Luzern"
+        },
+        {
+          "date": "So, 04.04.27, 18:00",
+          "location": "GZ Heuried, Zürich"
+        }
+      ],
+      "description": "\"To the Hands\" erzählt inmitten von globalen Vertreibungs- und Migrationskrisen von Flucht, Heimat, Verletzlichkeit und Verbindung. Der queerchor schweiz präsentiert Musik von Caroline Shaw, Aurora, ABBA und To Athena.<p></p>",
+      "imageUrl": "images/events/konzert-1797950978471.webp",
+      "imageAlt": "",
+      "button": {
+        "text": "Anmelden",
+        "href": "https://eventfrog.ch/de/p/gruppen/to-the-hands-konzerte-2027-des-queerchor-schweiz-7530355122494288827.html",
+        "newTab": true
+      }
+    },
+    {
+      "id": "konzert-1797951484962",
+      "title": "Femme • tastique @ Klangdialoge",
+      "dates": [
+        {
+          "date": "Fr, 02.04.27, 19:30",
+          "location": "Hottingersaal, Zürich (Teaserkonzert)"
+        },
         {
           "date": "Sa, 03.04.27, 15:00",
           "location": "Haus der Musik, Rapperswil SG"
-        },
+        }
+      ],
+      "description": "<br><p>Lange Zeit war die Musikgeschichte eine Geschichte der Männer. Doch abseits der bekannten Pfade existiert ein reiches Repertoire an Kammermusik, das von Frauen geschaffen wurde – voller Innovation, emotionaler Tiefe und technischer Brillanz. 2027 holt das Trio Note à Note Werke aus dem 20. und 21. Jahrhundert aus der Nische auf die Bühne. Ein Highlight des Programms ist die Uraufführung des eigens fürs Trio komponierten Werkes \"Seifeblätterli\" der Schweizer Komponistin Céline Fankhauser, ein weiteres die Aufführung der Suite von Rebecca Clarke, deren Manuskripte erst vor wenigen Jahren wiederentdeckt und verlegt wurden. Das Trio Note à Note hat das Werk für zwei Violinen und Klavier eigens für die Besetzung für zwei Flöten und Klavier arrangiert. Des weiteren erklingen Werke von Laura Pettigrew und Hedwige Chrétien.</p>",
+      "imageUrl": "images/events/konzert-1797951484962.webp",
+      "imageAlt": "",
+      "button": {
+        "text": "Anmelden",
+        "href": "https://eventfrog.ch/en/p/classical-music-operas/classical-music/festival-klangdialoge-mittags-konzert-rapperswil-jona-7532748771895030542.html",
+        "newTab": true
+      }
+    },
+    {
+      "id": "femme-tastique-2027",
+      "title": "Femme • tastique 2027",
+      "dates": [
         {
           "date": "So, 29.08.27, 17:00",
           "location": "Kirche Kleinhöchstetten"
